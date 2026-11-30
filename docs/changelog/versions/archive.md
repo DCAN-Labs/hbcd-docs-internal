@@ -17,11 +17,14 @@
 - [BR 20.1](BR2X/BR20.1.md)
 - [BR 20.0](BR2X/BR20.0.md)
 
-## Release 1.0
+## Release 1.1
 
 - [BR 15.2](BR1X/BR15.2.md)
 - [BR 15.1](BR1X/BR15.1.md)
 - [BR 15.0](BR1X/BR15.md)
+
+## Release 1.0
+
 - [BR 14.8](BR1X/BR14.8.md)
 - [BR 14.7](BR1X/BR14.7.md)
 - [BR 14.6](BR1X/BR14.6.md)
