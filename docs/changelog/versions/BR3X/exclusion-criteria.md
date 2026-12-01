@@ -11,7 +11,7 @@ The following are general criteria used across all beta releases associated with
 - No sites are excluded as of Release 2.0.
 
 #### Visits
-Visit completion is indicated by a value of `Complete` for `LaunchPad`, recording that the visit has closed (LaunchPad is the interface used for completing visit assessments and entering visit data directly into the Lasso platform). Only visits marked as `Complete` by the applicable release cutoff date are included. Cutoff dates per release are as follows:
+Visit completion is indicated by the status of `LaunchPad Complete`, recording that the visit has closed (LaunchPad is the interface used for completing visit assessments and entering visit data directly into the Lasso platform). Only visits marked as `LaunchPad Complete` by the applicable release cutoff date are included. Cutoff dates per release are as follows:
 
 <table class="table-no-vertical-lines">
 <thead>
