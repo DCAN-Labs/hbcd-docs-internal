@@ -54,6 +54,6 @@ The following are exclusion criteria specific to the indicated beta release:
 **Participants**:       
 Participants are excluded when the `Examiner` field for any REDCap survey is not set to `REDCap` (indicates possible modification of data between REDCap and LORIS, or data entered directly into LORIS).
 
-#### BR 30.3
+#### BR 30.3 Forward
 **Instruments**:        
 Individual instrument records are excluded when the `Examiner` field for a REDCap survey is not set to `REDCap` (indicates that data were either modified between REDCap and LORIS or entered directly into LORIS).
