@@ -60,7 +60,8 @@ nav:
 
   - Beta Releases: 
     - Known Issues: changelog/knownissues.md
-    - Release 3.0:    
+    - Release 3.0:
+        - Exclusion Criteria: changelog/versions/BR3X/exclusion-criteria.md
         - BR 30.3: changelog/versions/BR3X/BR30.3.md
         - BR 30.2: changelog/versions/BR3X/BR30.2.md
         - BR 30.1: changelog/versions/BR3X/BR30.1.md
