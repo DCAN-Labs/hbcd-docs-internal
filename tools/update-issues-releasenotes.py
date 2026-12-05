@@ -243,8 +243,9 @@ def group_issues_by_domain(df, release=False):
 # WORK
 df = load_and_filter(sheet_id, sheet_gid)
 
-# Filter out rows where "Status on RTDs" equals Excluded
+# Filter out rows where "Status on RTDs" equals Excluded and Domain equals "Unsure"
 df=df[df['Status on RTDs'] != 'Stuck/Excluded']
+# df=df[df['Domain'] != 'Unsure']
 
 # Save local copy for versioning
 df.to_csv("data/latest-gsheet-derived.tsv", sep='\t', index=False)

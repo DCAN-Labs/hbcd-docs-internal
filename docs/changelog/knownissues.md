@@ -141,6 +141,8 @@ This page documents issues associated with the next public data release, includi
 
 ---
 
+## Known Issues
+
 <div class="archive-controls">
   <div class="archive-controls-row">
     <input
@@ -201,6 +203,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Screening</td>
 <td>Remove <code>adm_bm_screen</code> table. (<b>ID-713</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Study Navigator</td>
+<td>Make age-related variables more user-friendly (anchoring to EDD makes them difficult to interpret and potentially inaccurate). (<b>ID-749</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 </tbody></table>
 
@@ -304,13 +312,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill pending'>Pending</span></td>
 <td>MAPS-EASI</td>
 <td>Merge <code>total_score</code> and <code>prorated_score</code> fields into a new <code>summary_score</code> field and remove. (<b>ID-52</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>MCHAT</td>
 <td>Move from V07a to V07 (n=4). Add dynamic filter to remove M-CHAT entries at V07a. (<b>ID-706</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
@@ -322,6 +330,30 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>FAD</td>
 <td>Set administration status to 'None' for N=14 cases with blank fields related to missing data only (incorrectly set to partial). (<b>ID-732</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>MAPS-TL</td>
+<td>Remove field <code>mh_cg_mapdb__inf_total_score_note</code>. (<b>ID-741</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>ecPROMIS CG-Child Relationship &lt;1yr</td>
+<td>Remove V03 participant with a total score of 0 (<code>sub-671*******</code>): should be null per measure's missingness rule. (<b>ID-742</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>MAPS-EASI</td>
+<td>Addition of "impaired irritability" indicator/scoring. (<b>ID-743</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>ERICA</td>
+<td>Update the ERICA Final-Derived (mh_cg_erica_3_9m_final) , age and date values to derive from ERICA Administration form instead of ERICA Codes (3–9M) form. (<b>ID-745</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -436,6 +468,18 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Convert all cases where ethanol is QNS to -999 ETOH. (<b>ID-719</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Blood/Nails</td>
+<td>Change code 3 labels from "Cancelled" to "Invalid"; remove -999 from <code>c_peth_b_cat</code> levels table. (<b>ID-739</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Blood</td>
+<td>Remove <code>s_peth_b</code> (no screening test for PEth). (<b>ID-740</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
+</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Nails</td>
@@ -511,12 +555,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
-<td>SU flags</td>
-<td>Make substance use flags in dynamic table cumulative. (<b>ID-671</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>ADI</td>
 <td>ADI in Static table (<code>par_gd_stc_adi_national_prcn</code>) is present, but completely unpopulated. (<b>ID-675</b>)</td>
@@ -562,6 +600,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Cannabis flag</td>
 <td>Fixed description of Rolled up cannabis flag. (<b>ID-669</b>)</td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>SU flags</td>
+<td>Make substance use flags in dynamic table cumulative. (<b>ID-671</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -639,6 +683,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Summary Forms</td>
 <td>Fixed Sequence numbering in <code>mri_ra_chkl_data</code> to increment for <code>start_time</code> fields. (<b>ID-73</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>BME-X</td>
+<td>Provide BME-X outputs for all available T1w/T2w images regardless of raw data QC (release currently only includes outputs for passing scans). (<b>ID-738</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -732,12 +782,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
-<td>Deferred Imitation</td>
-<td>Exclude <code>ncl_ch_di__v06_003_length_delay</code>. (<b>ID-728</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>VABS</td>
 <td>Include item-level data/scores. (<b>ID-731</b>)</td>
@@ -745,21 +789,21 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill'>TO DO</span></td>
-<td>SPM</td>
+<td>SPM-2</td>
 <td> (<b>ID-736</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>VIA</td>
 <td>Correct shadow matrix (all values currently null). (<b>ID-737</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>Vineland</td>
 <td>The Coping Skills, Domestic, and Written subscales are not administered at V05 because children are too young. However, for some participants, the missing reason is incorrectly coded as "Logic skipped" or "Unknown" in the shadow matrix. In addition, the age of one child is outside of the valid bounds for V05. (<b>ID-80</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -772,6 +816,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>CDI-2</td>
 <td>Addition of the MacArthur-Bates CDI-2 Language (<b>ID-661</b>)</td>
 <td style='text-align: center;'><span class=pill>30.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Deferred Imitation</td>
+<td>Exclude <code>ncl_ch_di__v06_003_length_delay</code>. (<b>ID-728</b>)</td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -817,6 +867,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill pending'>Pending</span></td>
 <td>GAD</td>
 <td>Exclude gestational age from infant sensor questionnaires (no V01 included). (<b>ID-705</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td></td>
+<td> (<b>ID-102</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -887,7 +943,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill pending'>Pending</span></td>
 <td>Anthropometrics</td>
 <td>Inclusion of <code>average_bmi</code>, <code>bmi_for_length_girls_z_score</code>, and <code>bmi_for_length_boys_z_score</code> fields. (<b>ID-47</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -960,10 +1016,10 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
-<td>ACG SU data</td>
-<td>Remove ACG substance use survey data. (<b>ID-689</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td><span class='pill open'>Open</span></td>
+<td>ASSIST V1</td>
+<td>Change data type for fields <code>pre_during__use__amount_{002 - 009}</code> from categorical to numeric. (<b>ID-746</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -975,6 +1031,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill resolved'>Resolved</span></td>
 <td>TLFB</td>
 <td>Remove emails present in <code>user_completion</code> field. (<b>ID-684</b>)</td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>ACG SU data</td>
+<td>Remove ACG substance use survey data. (<b>ID-689</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 </tbody></table>
@@ -1003,7 +1065,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill pending'>Pending</span></td>
 <td>Demo</td>
 <td>Relationship status was inappropriately collected at V02/V03 for all cohorts and should have been restricted to cases where there was a change in caregiver (i.e. only Alternative Caregiver cohorts should have this field populated). Data for non-ACG cohorts to be excluded. (<b>ID-53</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
@@ -1016,6 +1078,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>PROMIS</td>
 <td>Metadata indicates that PROMIS is scored on a 5-point Likert scale with scores ranging from 0-4, but an additional scale of 1-5 is used as well. Score field names will be updated properly distinguish the scales. (<b>ID-735</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Demo</td>
+<td>Change <code>sed_bm_demo_age__oth_001</code> data type to numeric. (<b>ID-747</b>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -1437,3 +1505,26 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
   }
 })();
 </script>
+
+
+## Biostatistics Workgroup Review
+
+The following instruments potentially have inaccurate scoring for a small number of participant sessions based on final review by the Biostatistics Workgroup. All of the following issues are intended to be resolved prior to Release 3.0 and will otherwise be documented as known issues.
+
+1. **Blank forms with a released score (usually 0). These should be NA:**
+    - PSS-4: 37
+    - eHITS: 19
+    - ScreenQ co-viewing: 128 (content 9, frequency 4)
+    - APA Level 1: 2 per domain
+    - ECBQ: 2 in each of three subscales
+    - ecPROMIS Caregiver-Child <1: 1 (Jen's case)
+
+2. **Incomplete forms scored where the documentation says not to:**
+    - PSS-4: 133 (README: total only when all 4 items are answered; the release sums the answered items)
+    - ScreenQ (README: no summary score if data are missing): access 44, frequency 213, content 294, co-viewing 487, total 728
+    - IBQ-R surgency 16, ECBQ behavioral 5 and surgency 3 (README: not computed when more than 40% of items are missing)
+
+3. **Add scoring rules to the documentation for the following and confirm that the current calculation (in this case, sum of the answered items) is accurate:**
+    - HOME-21 total: 11 *(update documentation with this or alternative intended rule)*
+    - eHITS: 11 *(update documentation with this or alternative intended rule)*
+
