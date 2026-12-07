@@ -199,7 +199,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tbody>
 
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>Screening</td>
 <td>Remove <code>adm_bm_screen</code> table. (<b>ID-713</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -254,7 +254,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>FamilyPregnacyID</td>
 <td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. (<b>ID-84</b>)</td>
-<td style='text-align: center;'><span class=pill>30.4</span></td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -297,13 +297,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>ecPROMIS CC</td>
 <td>N=12 V03 participants with &lt;3 item responses are incorrectly scored as <code>0</code> in <code>mh_cg_pms__cc__inf</code>; set values to null prior to analysis. (<b>ID-27</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>MAPS-TL (&lt;1yr)</td>
 <td>N=4 participants with no item responses are incorrectly scored as <code>0</code>; set values to null prior to analysis. (<b>ID-30</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -321,19 +321,19 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>ECBQ</td>
 <td>ECBQ scores of 8 ("Does not apply") are not being labeled as missing. Summary scores are computed for sessions that have too many missing item responses (see <a href="https://docs.hbcdstudy.org/latest/instruments/bcgi/ibqr/#scoring">scoring procedures</a>). (<b>ID-721</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>FAD</td>
 <td>Set administration status to 'None' for N=14 cases with blank fields related to missing data only (incorrectly set to partial). (<b>ID-732</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>MAPS-TL</td>
 <td>Remove field <code>mh_cg_mapdb__inf_total_score_note</code>. (<b>ID-741</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -341,8 +341,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>ecPROMIS CG-Child Relationship &lt;1yr</td>
-<td>Remove V03 participant with a total score of 0 (<code>sub-671*******</code>): should be null per measure's missingness rule. (<b>ID-742</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td>Remove V03 participant with a total score of 0: score field should be blank. (<b>ID-742</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
@@ -459,26 +459,26 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>All</td>
-<td>Push all blank codes as -999 (versus 999) to avoid confusion with actual values. (<b>ID-718</b>)</td>
-<td style='text-align: center;'><span class=pill>31.X</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
-<td>All</td>
 <td>Convert all cases where ethanol is QNS to -999 ETOH. (<b>ID-719</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>Blood/Nails</td>
 <td>Change code 3 labels from "Cancelled" to "Invalid"; remove -999 from <code>c_peth_b_cat</code> levels table. (<b>ID-739</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>Blood</td>
 <td>Remove <code>s_peth_b</code> (no screening test for PEth). (<b>ID-740</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>All</td>
+<td>Revert to using '999' in place of '-999' in level's index for categorical variables. For continuous variables, blank out cells with '999' and push corresponding note to the shadow matrix. (<b>ID-754</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -491,6 +491,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Blood PEth</td>
 <td>Address site cleaning practices affecting PEth results: retain all NYU values and exclude all UMD and UFL values. (<b>ID-44</b>)</td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>All</td>
+<td>Push all blank codes as -999 (versus 999) to avoid confusion with actual values. (<b>ID-718</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 </tbody></table>
 
@@ -573,7 +579,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>Dynamic</td>
 <td>Correct rolled up variables to be cumulative: ensure the rolled-over SU flags carry any V01 flag cumulatively if there is an entry at V02, regardless of where the SU flag is coming from (e.g. BioSpecimen, administered only at V01). (<b>ID-733</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -588,7 +594,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>Visit Info</td>
 <td>Harmonize participant status and withdrawal fields (<b>ID-79</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -673,7 +679,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>Anat-only</td>
 <td>Addition of processed derivatives for all MRI sessions missing functional data (with high quality anatomical data present). (<b>ID-710</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -770,7 +776,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>Bayley</td>
 <td>Remove invalid scores of <code>-9999</code>; until resolved, users should remove this participant data prior to analysis. (<b>ID-54</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
@@ -788,9 +794,9 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TO DO</span></td>
-<td>SPM-2</td>
-<td> (<b>ID-736</b>)</td>
+<td><span class='pill open'>Open</span></td>
+<td>SPM-2 Infant</td>
+<td>Resolve bug where T-score and 'Interpretive range' are not produced for TSS raw scores of 99 or 100 (for cases where all item-level data is present and values are in range). (<b>ID-736</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -800,9 +806,9 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
-<td>Vineland</td>
-<td>The Coping Skills, Domestic, and Written subscales are not administered at V05 because children are too young. However, for some participants, the missing reason is incorrectly coded as "Logic skipped" or "Unknown" in the shadow matrix. In addition, the age of one child is outside of the valid bounds for V05. (<b>ID-80</b>)</td>
+<td><span class='pill open'>Open</span></td>
+<td>SPM-2 Toddler</td>
+<td>Replace values of 0 with null for items with non-responses and blank corresponding raw and t-score field values (including 'Notes' field). (<b>ID-755</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -828,6 +834,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>CDI</td>
 <td>Percentiles incorrectly converted for N=36 cases, resulting in values &gt;100 ('Adjusted Percentile' incorrectly parsed from 'Total Produced' instead of 'Total Produced Percentile-sex (adjusted)') (<b>ID-78</b>)</td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Vineland</td>
+<td>The Coping Skills, Domestic, and Written subscales are not administered at V05 because children are too young. However, for some participants, the missing reason is incorrectly coded as "Logic skipped" or "Unknown" in the shadow matrix. In addition, the age of one child is outside of the valid bounds for V05. (<b>ID-80</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -1019,7 +1031,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>ASSIST V1</td>
 <td>Change data type for fields <code>pre_during__use__amount_{002 - 009}</code> from categorical to numeric. (<b>ID-746</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>LMP</td>
+<td>Review calculation of LMP and pregnancy recognition: using gestational weeks results in values that are too early. (<b>ID-753</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -1068,22 +1086,16 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
+<td><span class='pill open'>Open</span></td>
 <td>TIC</td>
 <td>Add Transition in Care flags. (<b>ID-694</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>PROMIS</td>
 <td>Metadata indicates that PROMIS is scored on a 5-point Likert scale with scores ranging from 0-4, but an additional scale of 1-5 is used as well. Score field names will be updated properly distinguish the scales. (<b>ID-735</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
-<td>Demo</td>
-<td>Change <code>sed_bm_demo_age__oth_001</code> data type to numeric. (<b>ID-747</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
