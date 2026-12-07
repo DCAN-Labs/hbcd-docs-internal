@@ -496,7 +496,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill resolved'>Resolved</span></td>
 <td>All</td>
 <td>Push all blank codes as -999 (versus 999) to avoid confusion with actual values. (<b>ID-718</b>)</td>
-<td style='text-align: center;'><span class=pill>31.X</span></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 </tbody></table>
 
@@ -518,7 +518,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>Age fields</td>
 <td>Chronological and adjusted age fall outside of 3-9 months in N=74 V03 sessions (site entry errors); exclude age values prior to analysis. (<b>ID-55</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -550,7 +550,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
-<td>Static table</td>
+<td>Static Participant Info</td>
 <td>N=14 participants have a Maternal Age at V01 of 0; exclude these values from analyses until corrected. (<b>ID-34</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
@@ -580,13 +580,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
-<td>Dynamic</td>
+<td>Dynamic Participant Info</td>
 <td>Correct rolled up variables to be cumulative: ensure the rolled-over SU flags carry any V01 flag cumulatively if there is an entry at V02, regardless of where the SU flag is coming from (e.g. BioSpecimen, administered only at V01). (<b>ID-733</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
-<td>Static</td>
+<td>Static Participant Info</td>
 <td>Address implausible maternal age at delivery values. (<b>ID-734</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
@@ -616,13 +616,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td>Static table</td>
+<td>Static Participant Info</td>
 <td>AOU race checkbox/constructed-variable inconsistency. (<b>ID-679</b>)</td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td>Static table</td>
+<td>Static Participant Info</td>
 <td>The <code>screen_race_multi__*</code> variables are almost entirely coded as '0' and should not be used for analysis. Users interested in race and ethnicity information should instead use the corresponding derived ACS race and ethnicity variable. Values will be corrected in a future release. (<b>ID-81</b>)</td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
 </tr>
@@ -658,7 +658,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>Raw QC Metrics</td>
 <td>Raw MR data QC metrics provided in the raw BIDS SCANS TSV files will be combined into a single table across participants/sessions. (<b>ID-155</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
@@ -670,13 +670,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>ReproTM</td>
 <td>Addition of individual functional network maps generated with template matching via ReproTM pipeline. (<b>ID-681</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>T1w/T2w</td>
 <td>Provide information on whether a T1w, T2w, or both T1w and T2w were used for MRI processing in tabulated form. (<b>ID-708</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
@@ -694,7 +694,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>BME-X</td>
 <td>Provide BME-X outputs for all available T1w/T2w images regardless of raw data QC (release currently only includes outputs for passing scans). (<b>ID-738</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -1075,13 +1075,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
-<td>Demo</td>
+<td>Demographics</td>
 <td>Add household roster fields capturing the sex of listed individuals (adult &amp; child tables). (<b>ID-50</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
-<td>Demo</td>
+<td>Demographics</td>
 <td>Relationship status was inappropriately collected at V02/V03 for all cohorts and should have been restricted to cases where there was a change in caregiver (i.e. only Alternative Caregiver cohorts should have this field populated). Data for non-ACG cohorts to be excluded. (<b>ID-53</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
@@ -1105,13 +1105,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td>Demo</td>
+<td>Demographics</td>
 <td>Roster was inappropriately collected at V02/V03 for all cohorts and should have been restricted to V02 PNRs and alternate caregiver cohorts; to be excluded. (<b>ID-60</b>)</td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td>Demo</td>
+<td>Demographics</td>
 <td>Addition of V6 Adult and V6 Child Demographics (<b>ID-64</b>)</td>
 <td style='text-align: center;'><span class=pill>30.0</span></td>
 </tr>
