@@ -356,6 +356,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Update the ERICA Final-Derived (mh_cg_erica_3_9m_final) , age and date values to derive from ERICA Administration form instead of ERICA Codes (3–9M) form. (<b>ID-745</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill pending'>Pending</span></td>
+<td>ERICA</td>
+<td>Remove ERICA Codes (3-9m) and ERICA Codes (3-9m)-Reliability. (<b>ID-752</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>CHAOS</td>
@@ -779,12 +785,9 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>Deferred Imitation</td>
-<td>(1) Potentially remove forms set to <code>Complete/All</code> despite missing data entry (pending confirmation after further review). 
- (2) Review Delay values of '0' for 'Minutes' and why Delay values are missing. 
- (3) Backpopulate <code>Language</code> field with default value of <code>English</code> for instances administered prior to 2026-10-31 (leadership approval required). 
- (4) Investigate why unchecked checkbox in form is not reflected in field. (<b>ID-712</b>)</td>
+<td>Review Delay values of '0' for 'Minutes' and why Delay values are missing. (<b>ID-712</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -809,6 +812,24 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>SPM-2 Toddler</td>
 <td>Replace values of 0 with null for items with non-responses and blank corresponding raw and t-score field values (including 'Notes' field). (<b>ID-755</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Deferred Imitation</td>
+<td>Some instances appear as ‘Complete/All’, but contain no data. Under review to address for 3.1. (<b>ID-756</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Deferred Imitation</td>
+<td>Backpopulate <code>Language</code> field with default value of <code>English</code> for instances administered prior to 2026-10-31 (leadership approval required). (<b>ID-757</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill pending'>Pending</span></td>
+<td>Deferred Imitation</td>
+<td>Investigate why unchecked checkbox in form is not reflected in field: The non-certified administrator error code was not added until October 3rd. Expert review was occurring at that time. Administrations that did not meet standards and were conducted by non-certified administrators were recorded as ‘experimenter error’. (<b>ID-758</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
