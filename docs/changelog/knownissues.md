@@ -252,6 +252,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
+<td>Language field</td>
+<td>Back-populate <code>Language</code> field with default value of <code>English</code> for instances administered prior to 2026-10-31 (leadership approval required). (<b>ID-757</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
 <td>FamilyPregnacyID</td>
 <td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. (<b>ID-84</b>)</td>
 <td style='text-align: center;'><span class=pill>TBD</span></td>
@@ -818,12 +824,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>Deferred Imitation</td>
 <td>Some instances appear as ‘Complete/All’, but contain no data. Under review to address for 3.1. (<b>ID-756</b>)</td>
-<td style='text-align: center;'><span class=pill>31.X</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
-<td>Deferred Imitation</td>
-<td>Backpopulate <code>Language</code> field with default value of <code>English</code> for instances administered prior to 2026-10-31 (leadership approval required). (<b>ID-757</b>)</td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
