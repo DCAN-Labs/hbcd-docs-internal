@@ -256,12 +256,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Back-populate <code>Language</code> field with default value of <code>English</code> for instances administered prior to 2026-10-31 (leadership approval required). (<b>ID-757</b>)</td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
-<td>FamilyPregnacyID</td>
-<td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. (<b>ID-84</b>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Score text</td>
@@ -357,7 +351,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>ERICA</td>
 <td>Update the ERICA Final-Derived (mh_cg_erica_3_9m_final) , age and date values to derive from ERICA Administration form instead of ERICA Codes (3–9M) form. (<b>ID-745</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -638,6 +632,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>The <code>screen_race_multi__*</code> variables are almost entirely coded as '0' and should not be used for analysis. Users interested in race and ethnicity information should instead use the corresponding derived ACS race and ethnicity variable. Values will be corrected in a future release. (<b>ID-81</b>)</td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>FamilyPregnacyID</td>
+<td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. (<b>ID-84</b>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
 </tbody></table>
 
 </div>
@@ -697,12 +697,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
-<td>Summary Forms</td>
-<td>Fixed Sequence numbering in <code>mri_ra_chkl_data</code> to increment for <code>start_time</code> fields. (<b>ID-73</b>)</td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>BME-X</td>
 <td>Provide BME-X outputs for all available T1w/T2w images regardless of raw data QC (release currently only includes outputs for passing scans). (<b>ID-738</b>)</td>
@@ -755,6 +749,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>ModelArrayIO</td>
 <td>Final checks to confirm outputs are as expected. (<b>ID-722</b>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Summary Forms</td>
+<td>Fixed Sequence numbering in <code>mri_ra_chkl_data</code> to increment for <code>start_time</code> fields. (<b>ID-73</b>)</td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -829,8 +829,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>Deferred Imitation</td>
-<td>Investigate why unchecked checkbox in form is not reflected in field: The non-certified administrator error code was not added until October 3rd. Expert review was occurring at that time. Administrations that did not meet standards and were conducted by non-certified administrators were recorded as ‘experimenter error’. (<b>ID-758</b>)</td>
-<td style='text-align: center;'><span class=pill>30.4</span></td>
+<td>Fields <code>fev2_007</code> and <code>sev_007</code> were added on October 23, 2025, after data collection had begun. As a result, unchecked checkboxes were not captured in the data. The Shadow Matrix will be updated to include the note "Field not available at time of administration" when the form is marked "Complete/All," was administered before October 23, 2025, and the field is blank. (<b>ID-758</b>)</td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
