@@ -81,7 +81,7 @@ def build_table(domain, rows):
             f"<td><span class='{status_pill_style}'>{html.escape(str(status))}</span></td>"
         )
         table_parts.append(f"<td>{html.escape(str(table))}</td>")
-        table_parts.append(f"<td>{summary_html} (<b>{html.escape(str(issue_id))}</b>)</td>")
+        table_parts.append(f"<td>{summary_html} (<a href='https://ucsd-actri.monday.com/item/{html.escape(str(issue_id))}' target='_blank'>{html.escape(str(issue_id))}</a>)</td>")
         table_parts.append(
             f"<td style='text-align: center;'><span class=pill>{html.escape(str(br))}</span></td>"
         )
@@ -112,7 +112,7 @@ def build_table_releasenotes(domain, rows):
             f"<td><span class='{status_pill_style}'>{html.escape(str(status))}</span></td>"
         )
         table_parts.append(f"<td>{html.escape(str(table))}</td>")
-        table_parts.append(f"<td>{summary_html} (<b>{html.escape(str(issue_id))}</b>)</td>")
+        table_parts.append(f"<td>{summary_html} (<a href='https://ucsd-actri.monday.com/item/{html.escape(str(issue_id))}' target='_blank'>{html.escape(str(issue_id))}</a>)</td>")
         table_parts.append("</tr>")
     table_parts.append("</tbody></table>")
 
