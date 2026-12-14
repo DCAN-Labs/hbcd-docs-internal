@@ -140,7 +140,9 @@
 This page tracks issues and updates associated with the next public data release, including open known issues, pending updates, and resolved/completed items.
 
 - **Resolution status**: Items are not marked as resolved until final review and sign-off by Workgroups/SMEs to confirm successful implementation. <span class='pill pending small'>Pending</span> indicates that an issue has been addressed by the HDCC, but still requires final sign-off.
-- **Public documentation**: Issues relevant to currently available release data are also documented in the public-facing [HBCD Data Release Docs](https://docs.hbcdstudy.org/latest/changelog/issues-updates/). Issues that do not affect public release data (e.g., issues specific to beta release data) are tracked internally on this page only and marked with <i class="fa-solid fa-eye-slash icon-rotate icon-small"></i>in the tables below.
+
+- **Public documentation**: Issues affecting currently available releases are also documented in the public-facing [**HBCD Data Release Docs**](https://docs.hbcdstudy.org/latest/changelog/issues-updates/). Issues limited to non-public data (e.g., beta releases) are tracked internally on this page only and marked with <i class="fa-solid fa-eye-slash icon-rotate icon-small"></i> in the tables below.
+
 - **Prior releases**: See the [Resolved Issues Archive](resolved-archive.html) for a running list of issues and updates associated with previous releases.
 
 ---
