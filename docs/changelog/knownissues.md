@@ -208,7 +208,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill open'>Open</span></td>
 <td>Study Navigator</td>
 <td>Make age-related variables more user-friendly (anchoring to EDD makes them difficult to interpret and potentially inaccurate). (<a href='https://ucsd-actri.monday.com/item/ID-749' target='_blank'>ID-749</a>)</td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 </tbody></table>
 
@@ -256,6 +256,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Back-populate <code>Language</code> field with default value of <code>English</code> for instances administered prior to 2026-10-31 (leadership approval required). (<a href='https://ucsd-actri.monday.com/item/ID-757' target='_blank'>ID-757</a>)</td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Identifier columns</td>
+<td>Corrections to ensure consistent use of <code>participant_id</code> and <code>session_id</code> identifier fields across data. (<a href='https://ucsd-actri.monday.com/item/ID-762' target='_blank'>ID-762</a>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
+</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Score text</td>
@@ -273,6 +279,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Incorrect JSONs</td>
 <td>Metadata field values were corrected for several instruments, but are not yet corrected in the JSON files. IN PARTICULAR, PLEASE CHECK <code>type_data</code> CAREFULLY as an incorrect data type may impact analyses. Impacted instruments include: <strong>APA 1/2</strong>, <strong>Bayley-4</strong>, and <strong>EEG Form-2</strong>. See details in <a href="../release-notes/#data-warning">Release Notes</a>. (<a href='https://ucsd-actri.monday.com/item/ID-83' target='_blank'>ID-83</a>)</td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>FamilyPregnacyID</td>
+<td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. (<a href='https://ucsd-actri.monday.com/item/ID-84' target='_blank'>ID-84</a>)</td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 </tbody></table>
 
@@ -353,7 +365,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>ERICA</td>
-<td>Update the ERICA Final-Derived (mh_cg_erica_3_9m_final) , age and date values to derive from ERICA Administration form instead of ERICA Codes (3–9M) form. (<a href='https://ucsd-actri.monday.com/item/ID-745' target='_blank'>ID-745</a>)</td>
+<td>Update the ERICA Final-Derived (mh_cg_erica_3_9m_final), age and date values to derive from ERICA Administration form instead of ERICA Codes (3–9M) form. (<a href='https://ucsd-actri.monday.com/item/ID-745' target='_blank'>ID-745</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -361,6 +373,18 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>ERICA</td>
 <td>Remove ERICA Codes (3-9m) and ERICA Codes (3-9m)-Reliability. (<a href='https://ucsd-actri.monday.com/item/ID-752' target='_blank'>ID-752</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>MAPS-TL (Tod)</td>
+<td>The data dictionary description for <code>mh_cg_mapstl__tod_036</code> is currently a duplicate of <code>037</code> and should instead read: "Have a “short fuse” (become angry quickly)”. (<a href='https://ucsd-actri.monday.com/item/ID-759' target='_blank'>ID-759</a>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>ERICA</td>
+<td>Restore data available in release 2.1, but now missing, for ERICA Codes (3-9M) (n=51) and ERICA Codes (3-9M)-Reliability (n=66). (<a href='https://ucsd-actri.monday.com/item/ID-763' target='_blank'>ID-763</a>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -480,12 +504,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Remove <code>s_peth_b</code> (no screening test for PEth). (<a href='https://ucsd-actri.monday.com/item/ID-740' target='_blank'>ID-740</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
-<td>All</td>
-<td>Revert to using '999' in place of '-999' in level's index for categorical variables. For continuous variables, blank out cells with '999' and push corresponding note to the shadow matrix. (<a href='https://ucsd-actri.monday.com/item/ID-754' target='_blank'>ID-754</a>)</td>
-<td style='text-align: center;'><span class=pill>31.X</span></td>
-</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Nails</td>
@@ -573,15 +591,15 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>MAD</td>
-<td>Correct static maternal age at delivery. (<a href='https://ucsd-actri.monday.com/item/ID-676' target='_blank'>ID-676</a>)</td>
+<td>Values where DOB is not known for MAD have been blanked out to remove implausible age values. (<a href='https://ucsd-actri.monday.com/item/ID-676' target='_blank'>ID-676</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
-<td><span class='pill open'>Open</span></td>
+<td><span class='pill pending'>Pending</span></td>
 <td>GAD</td>
-<td>Correct static gestational age at delivery. (<a href='https://ucsd-actri.monday.com/item/ID-677' target='_blank'>ID-677</a>)</td>
+<td>Values where DOB is not known for GAD have been blanked out to remove implausible age values. There are still 4 cases where GAD is below 21 weeks. These cases as well as the established range of biologically plausible values to be reviewed by SMEs (<a href='https://ucsd-actri.monday.com/item/ID-677' target='_blank'>ID-677</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -593,8 +611,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>Static Participant Info</td>
-<td>Address implausible maternal age at delivery values. (<a href='https://ucsd-actri.monday.com/item/ID-734' target='_blank'>ID-734</a>)</td>
-<td style='text-align: center;'><span class=pill>30.4</span></td>
+<td>Correct AOU race categorization for AI/AN (currently NH-Asian). Field to be removed for Release 3.0 if not addressed. (<a href='https://ucsd-actri.monday.com/item/ID-760' target='_blank'>ID-760</a>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
@@ -631,12 +649,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Static Participant Info</td>
 <td>The <code>screen_race_multi__*</code> variables are almost entirely coded as '0' and should not be used for analysis. Users interested in race and ethnicity information should instead use the corresponding derived ACS race and ethnicity variable. Values will be corrected in a future release. (<a href='https://ucsd-actri.monday.com/item/ID-81' target='_blank'>ID-81</a>)</td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="true" hidden>
-<td><span class='pill resolved'>Resolved</span></td>
-<td>FamilyPregnacyID</td>
-<td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. (<a href='https://ucsd-actri.monday.com/item/ID-84' target='_blank'>ID-84</a>)</td>
-<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 </tbody></table>
 
@@ -972,8 +984,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Adjusted age contains N=303 "unknown missing" values that are also missing 'Date of Administration'. (<a href='https://ucsd-actri.monday.com/item/ID-33' target='_blank'>ID-33</a>)</td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill pending'>Pending</span></td>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>Anthropometrics</td>
 <td>Inclusion of <code>average_bmi</code>, <code>bmi_for_length_girls_z_score</code>, and <code>bmi_for_length_boys_z_score</code> fields. (<a href='https://ucsd-actri.monday.com/item/ID-47' target='_blank'>ID-47</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
@@ -1056,7 +1068,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
-<td>LMP</td>
+<td>LMP Calculation</td>
 <td>Review calculation of LMP and pregnancy recognition: using gestational weeks results in values that are too early. (<a href='https://ucsd-actri.monday.com/item/ID-753' target='_blank'>ID-753</a>)</td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
@@ -1117,6 +1129,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>PROMIS</td>
 <td>Metadata indicates that PROMIS is scored on a 5-point Likert scale with scores ranging from 0-4, but an additional scale of 1-5 is used as well. Score field names will be updated properly distinguish the scales. (<a href='https://ucsd-actri.monday.com/item/ID-735' target='_blank'>ID-735</a>)</td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>HOME-21</td>
+<td>Address skipped Data Dictionary level 2 for field <code>sed_cg_home_it_008</code>. REDCap team to review." (<a href='https://ucsd-actri.monday.com/item/ID-761' target='_blank'>ID-761</a>)</td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
