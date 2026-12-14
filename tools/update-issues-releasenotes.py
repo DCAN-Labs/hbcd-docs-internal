@@ -72,7 +72,8 @@ def build_table(domain, rows):
 <tbody>
 """)
 
-    for issue_id, table, summary_html, br, is_resolved, status in rows:
+    for issue_id, table, summary_html, br, is_resolved, status, is_internal in rows:
+        internal_note = ' (internal only)' if is_internal else ''
         status_pill_style = "pill open" if status == "Open" else "pill pending" if status == "Pending" else "pill resolved" if status == "Resolved" else "pill"
         # Keep resolved rows in the page so readers can reveal them.
         row_attrs = ' data-known-issue-row data-resolved="true" hidden' if is_resolved else ' data-known-issue-row data-resolved="false"'
@@ -81,7 +82,7 @@ def build_table(domain, rows):
             f"<td><span class='{status_pill_style}'>{html.escape(str(status))}</span></td>"
         )
         table_parts.append(f"<td>{html.escape(str(table))}</td>")
-        table_parts.append(f"<td>{summary_html} (<a href='https://ucsd-actri.monday.com/item/{html.escape(str(issue_id))}' target='_blank'>{html.escape(str(issue_id))}</a>)</td>")
+        table_parts.append(f"<td>{summary_html} <a href='https://ucsd-actri.monday.com/item/{html.escape(str(issue_id))}' target='_blank'>{html.escape(str(issue_id))}</a><i>{internal_note}</i></td>")
         table_parts.append(
             f"<td style='text-align: center;'><span class=pill>{html.escape(str(br))}</span></td>"
         )
@@ -103,7 +104,8 @@ def build_table_releasenotes(domain, rows):
 <tbody>
 """)
 
-    for issue_id, table, summary_html, is_resolved, status in rows:
+    for issue_id, table, summary_html, is_resolved, status, is_internal in rows:
+        # internal_note = ' (internal only)' if is_internal else ''
         status_pill_style = "pill open" if status == "Open" else "pill pending" if status == "Pending" else "pill resolved" if status == "Resolved" else "pill"
         # Keep resolved rows in the page so readers can reveal them.
         row_attrs = ' data-known-issue-row data-resolved="true" hidden' if is_resolved else ' data-known-issue-row data-resolved="false"'
@@ -112,7 +114,7 @@ def build_table_releasenotes(domain, rows):
             f"<td><span class='{status_pill_style}'>{html.escape(str(status))}</span></td>"
         )
         table_parts.append(f"<td>{html.escape(str(table))}</td>")
-        table_parts.append(f"<td>{summary_html} (<a href='https://ucsd-actri.monday.com/item/{html.escape(str(issue_id))}' target='_blank'>{html.escape(str(issue_id))}</a>)</td>")
+        table_parts.append(f"<td>{summary_html} <a href='https://ucsd-actri.monday.com/item/{html.escape(str(issue_id))}' target='_blank'>{html.escape(str(issue_id))}</a></td>")
         table_parts.append("</tr>")
     table_parts.append("</tbody></table>")
 
@@ -216,6 +218,7 @@ def group_issues_by_domain(df, release=False):
         br = row["BR"]
         status = row["Status on RTDs"]
         is_resolved = status == "Resolved"
+        is_internal = bool(row["Is Internal"])
 
         # Convert Markdown to HTML and strip the outer <p> tags.
         summary_html = markdown.markdown(
@@ -231,11 +234,11 @@ def group_issues_by_domain(df, release=False):
 
         if release:
             grouped_by_domain.setdefault(domain, []).append(
-                (issue_id, table, summary_html, is_resolved, status)
+                (issue_id, table, summary_html, is_resolved, status, is_internal)
             )
         else:
             grouped_by_domain.setdefault(domain, []).append(
-                (issue_id, table, summary_html, br, is_resolved, status)
+                (issue_id, table, summary_html, br, is_resolved, status, is_internal)
             )
 
     return grouped_by_domain
@@ -249,6 +252,9 @@ df=df[df['Status on RTDs'] != 'Stuck/Excluded']
 
 # Save local copy for versioning
 df.to_csv("data/latest-gsheet-derived.tsv", sep='\t', index=False)
+
+# Flag internal-only issues before 'Type' is overwritten below
+df['Is Internal'] = df['Type'].astype(str).str.contains('internal', case=False, na=False)
 
 # for rows where df['Status on RTDs'] == 'Resolved', set the 'type' to 'resolved' - REMOVE THIS LINE?
 df.loc[df['Status on RTDs'] == 'Resolved', 'Type'] = 'resolved'
