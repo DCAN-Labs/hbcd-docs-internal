@@ -132,18 +132,18 @@
 }
 </style>
 
+
+
+
 # Known Issues & Updates
 
 This page tracks issues and updates associated with the next public data release, including open known issues, pending updates, and resolved/completed items.
 
-- **Resolution status**: Items are not marked as resolved until final review and sign-off by Workgroups/SMEs to confirm successful implementation. <span class='pill pending'>Pending</span> indicates that an issue has been addressed by the HDCC, but still requires final sign-off.
-- **Public documentation**: Issues relevant to currently available release data are also documented in the public-facing[HBCD Data Release Docs](https://docs.hbcdstudy.org/latest/changelog/issues-updates/). Issues that do not affect public release data (e.g., issues specific to beta release data) are tracked internally on this page only and marked with <i class="fa-solid fa-eye-slash icon-rotate"></i> in the tables below.
-
+- **Resolution status**: Items are not marked as resolved until final review and sign-off by Workgroups/SMEs to confirm successful implementation. <span class='pill pending small'>Pending</span> indicates that an issue has been addressed by the HDCC, but still requires final sign-off.
+- **Public documentation**: Issues relevant to currently available release data are also documented in the public-facing [HBCD Data Release Docs](https://docs.hbcdstudy.org/latest/changelog/issues-updates/). Issues that do not affect public release data (e.g., issues specific to beta release data) are tracked internally on this page only and marked with <i class="fa-solid fa-eye-slash icon-rotate icon-small"></i>in the tables below.
 - **Prior releases**: See the [Resolved Issues Archive](resolved-archive.html) for a running list of issues and updates associated with previous releases.
 
 ---
-
-## Known Issues
 
 <div class="archive-controls">
   <div class="archive-controls-row">
@@ -1559,25 +1559,4 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 })();
 </script>
 
-
-## Biostatistics Workgroup Review
-
-The following instruments potentially have inaccurate scoring for a small number of participant sessions based on final review by the Biostatistics Workgroup. All of the following issues are intended to be resolved prior to Release 3.0 and will otherwise be documented as known issues.
-
-1. **Blank forms with a released score (usually 0). These should be NA:**
-    - PSS-4: 37
-    - eHITS: 19
-    - ScreenQ co-viewing: 128 (content 9, frequency 4)
-    - APA Level 1: 2 per domain
-    - ECBQ: 2 in each of three subscales
-    - ecPROMIS Caregiver-Child <1: 1 (Jen's case)
-
-2. **Incomplete forms scored where the documentation says not to:**
-    - PSS-4: 133 (README: total only when all 4 items are answered; the release sums the answered items)
-    - ScreenQ (README: no summary score if data are missing): access 44, frequency 213, content 294, co-viewing 487, total 728
-    - IBQ-R surgency 16, ECBQ behavioral 5 and surgency 3 (README: not computed when more than 40% of items are missing)
-
-3. **Add scoring rules to the documentation for the following and confirm that the current calculation (in this case, sum of the answered items) is accurate:**
-    - HOME-21 total: 11 *(update documentation with this or alternative intended rule)*
-    - eHITS: 11 *(update documentation with this or alternative intended rule)*
 

@@ -96,7 +96,9 @@ code, pre {
   margin-right: 0.4em;
   font-size: 1em;
 }
-
+.icon-small {
+  font-size: 0.75em;
+}
 .internal-tip {
   position: relative;
   cursor: help;
@@ -178,6 +180,12 @@ code, pre {
   font-weight: 500;
   font-size: 0.9em;
   background-color: #199bd6 !important;
+}
+.pill.small {
+  font-size: 0.7em;
+  padding: 1px 5px;
+  line-height: 1.2;
+  border-radius: 10px;
 }
 .pill.resolved {
   display: inline-block;

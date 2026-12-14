@@ -60,6 +60,7 @@ nav:
 
   - Beta Releases: 
     - Known Issues: changelog/knownissues.md
+    - Biostats Review: changelog/biostats-review.md
     - Release 3.0:
         - Exclusion Criteria: changelog/versions/BR3X/exclusion-criteria.md
         - BR 30.4: changelog/versions/BR3X/BR30.4.md
