@@ -578,7 +578,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
-<td>Static Participant Info</td>
+<td>MAV01</td>
 <td>N=14 participants have a Maternal Age at V01 of 0; exclude these values from analyses until corrected. <a href='https://ucsd-actri.monday.com/item/ID-34' target='_blank'>ID-34</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
