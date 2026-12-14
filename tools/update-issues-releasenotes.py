@@ -74,7 +74,7 @@ def build_table(domain, rows):
     
     for issue_id, table, summary_html, br, is_resolved, status, is_internal in rows:
         # internal_note = ' (internal only)' if is_internal else ''
-        internal_note = '  <i class="fa-solid fa-eye-slash icon-rotate"></i>' if is_internal else ''
+        internal_note = '  <i class="fa-solid fa-eye-slash icon-rotate" title="Excluded from public documentation; not relevant to end users." aria-label="Excluded from public documentation; not relevant to end users."></i>' if is_internal else ''
         status_pill_style = "pill open" if status == "Open" else "pill pending" if status == "Pending" else "pill resolved" if status == "Resolved" else "pill"
         # Keep resolved rows in the page so readers can reveal them.
         row_attrs = ' data-known-issue-row data-resolved="true" hidden' if is_resolved else ' data-known-issue-row data-resolved="false"'
