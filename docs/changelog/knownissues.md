@@ -134,15 +134,12 @@
 
 # Known Issues & Updates
 
-This page documents issues associated with the next public data release, including open known issues and pending updates, and resolved issues/updates. Items are not marked as resolved until final review and approval by Workgroups/SMEs. Items relevant to currently available release data are also documented in the public-facing [HBCD Data Release Docs](https://docs.hbcdstudy.org/latest/changelog/issues-updates/). See the [Resolved Issues Archive](resolved-archive.html) for a running list of items associated with prior releases.
+This page tracks issues and updates associated with the next public data release, including open known issues, pending updates, and resolved/completed items.
 
-!!! danger "Issue Status "Pending""
-    Items labeled with "Pending" have been resolved by the HDCC and require final review and sign-off from Workgroups/SMEs to confirm successful implementation. Final sign-off is required prior to inclusion in the public release: please review ASAP.
+- **Resolution status**: Items are not marked as resolved until final review and sign-off by Workgroups/SMEs to confirm successful implementation. <span class='pill pending'>Pending</span> indicates that an issue has been addressed by the HDCC, but still requires final sign-off.
+- **Public documentation**: Issues relevant to currently available release data are also documented in the public-facing[HBCD Data Release Docs](https://docs.hbcdstudy.org/latest/changelog/issues-updates/). Issues that do not affect public release data (e.g., issues specific to beta release data) are tracked internally on this page only and marked with <i class="fa-solid fa-eye-slash icon-rotate"></i> in the tables below.
 
-<!-- !!! info "Internal only - <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation; not relevant to end users."></i>"
-    **Internal Only** indicates that an issue is not relevant to end users and is therefore excluded from the official public release documentation on the HBCD Docs site (see [Known Issues]). Examples include issues identified during beta releases that do not affect the current public release data.
-
-    BR issues that remain unresolved at the time of a public release will be updated for inclusion in the public release documentation, as appropriate. -->
+- **Prior releases**: See the [Resolved Issues Archive](resolved-archive.html) for a running list of issues and updates associated with previous releases.
 
 ---
 
