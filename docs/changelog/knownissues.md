@@ -268,12 +268,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td>Score text</td>
-<td>Text inappropriately located in score fields where score is missing to be moved to corresponding 'notes' field (impacts ecPROMIS-PAGS; MAPS-TL; SPM-2). <a href='https://ucsd-actri.monday.com/item/ID-36' target='_blank'>ID-36</a><i></i></td>
-<td style='text-align: center;'><span class=pill>30.2</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="true" hidden>
-<td><span class='pill resolved'>Resolved</span></td>
 <td>Concatenation</td>
 <td>MRI, EEG and Axtivity derivative concatenation run directly on the de-ID bucket instead of the re-ID bucket <a href='https://ucsd-actri.monday.com/item/ID-692' target='_blank'>ID-692</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
@@ -443,6 +437,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>ERICA</td>
 <td>Update the logic to exclude REDCap surveys that are <em>in progress</em>, <em>partial</em>, or <em>none</em>. <a href='https://ucsd-actri.monday.com/item/ID-717' target='_blank'>ID-717</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>MAPS-TL</td>
+<td>Text entered in score fields when scores are missing moved to the corresponding <code></code>notes` fields. <a href='https://ucsd-actri.monday.com/item/ID-765' target='_blank'>ID-765</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.2</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -868,6 +868,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>SPM-2</td>
+<td>Text entered in score fields when scores are missing moved to the corresponding <code></code>notes` fields. <a href='https://ucsd-actri.monday.com/item/ID-766' target='_blank'>ID-766</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>CDI</td>
 <td>Percentiles incorrectly converted for N=36 cases, resulting in values &gt;100 ('Adjusted Percentile' incorrectly parsed from 'Total Produced' instead of 'Total Produced Percentile-sex (adjusted)') <a href='https://ucsd-actri.monday.com/item/ID-78' target='_blank'>ID-78</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
@@ -1023,6 +1029,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>PEDsQL</td>
 <td>Addition of the PEDsQL <a href='https://ucsd-actri.monday.com/item/ID-70' target='_blank'>ID-70</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>ecPROMIS-PAGS</td>
+<td>Text entered in score fields when scores are missing moved to the corresponding notes fields. <a href='https://ucsd-actri.monday.com/item/ID-764' target='_blank'>ID-764</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.2</span></td>
 </tr>
 </tbody></table>
 
