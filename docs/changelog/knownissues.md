@@ -214,6 +214,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Make age-related variables more user-friendly (anchoring to EDD makes them difficult to interpret and potentially inaccurate). <a href='https://ucsd-actri.monday.com/item/ID-749' target='_blank'>ID-749</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Study Navigators</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-645' target='_blank'>ID-645</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
 </tbody></table>
 
 </div>
@@ -268,6 +274,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>Language</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-517' target='_blank'>ID-517</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>Concatenation</td>
 <td>MRI, EEG and Axtivity derivative concatenation run directly on the de-ID bucket instead of the re-ID bucket <a href='https://ucsd-actri.monday.com/item/ID-692' target='_blank'>ID-692</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
@@ -303,13 +315,13 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>ecPROMIS CC</td>
-<td>N=12 V03 participants with &lt;3 item responses are incorrectly scored as <code>0</code> in <code>mh_cg_pms__cc__inf</code>; set values to null prior to analysis. <a href='https://ucsd-actri.monday.com/item/ID-27' target='_blank'>ID-27</a><i></i></td>
+<td>Set score of <code>0</code> to null for V03 participants with &lt;3 item responses (n=12) (<code>mh_cg_pms__cc__inf</code>). <a href='https://ucsd-actri.monday.com/item/ID-27' target='_blank'>ID-27</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>MAPS-TL (&lt;1yr)</td>
-<td>N=4 participants with no item responses are incorrectly scored as <code>0</code>; set values to null prior to analysis. <a href='https://ucsd-actri.monday.com/item/ID-30' target='_blank'>ID-30</a><i></i></td>
+<td>Set score of <code>0</code> to null for participants with no item responses (n=4). <a href='https://ucsd-actri.monday.com/item/ID-30' target='_blank'>ID-30</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -416,6 +428,24 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>ERICA</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-508' target='_blank'>ID-508</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>ERICA</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-635' target='_blank'>ID-635</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>ECBQ</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-646' target='_blank'>ID-646</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>MAPS-EASI</td>
 <td>Addition of the MAPS-EASI- Toddler <a href='https://ucsd-actri.monday.com/item/ID-68' target='_blank'>ID-68</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
@@ -481,7 +511,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>Nails</td>
-<td>Nails ethanol coding error. <a href='https://ucsd-actri.monday.com/item/ID-700' target='_blank'>ID-700</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td>Update ethanol coding to discriminate 'Screen negative' from QNS <em>(Workgroup)</em>. <a href='https://ucsd-actri.monday.com/item/ID-700' target='_blank'>ID-700</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -516,9 +546,67 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>Nails &amp; Urine</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-506' target='_blank'>ID-506</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Nails</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-522' target='_blank'>ID-522</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Olink</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-633' target='_blank'>ID-633</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Urine</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-649' target='_blank'>ID-649</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>All</td>
 <td>Push all blank codes as -999 (versus 999) to avoid confusion with actual values. <a href='https://ucsd-actri.monday.com/item/ID-718' target='_blank'>ID-718</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
+</tr>
+</tbody></table>
+
+</div>
+
+<div data-known-issue-domain markdown="1" hidden>
+
+### Demographics
+
+<table class="compact-table-no-vertical-lines">
+<thead>
+<tr style="font-size: 1.1em;">
+<th>Status</th><th>Table/Topic</th><th>Summary</th>
+<th>BR</th></tr>
+</thead>
+<tbody>
+
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Basic Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-631' target='_blank'>ID-631</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>SU Flags</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-652' target='_blank'>ID-652</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Visit Info</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-653' target='_blank'>ID-653</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
 </tr>
 </tbody></table>
 
@@ -541,6 +629,18 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Age fields</td>
 <td>Chronological and adjusted age fall outside of 3-9 months in N=74 V03 sessions (site entry errors); exclude age values prior to analysis. <a href='https://ucsd-actri.monday.com/item/ID-55' target='_blank'>ID-55</a><i></i></td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>.set files</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-502' target='_blank'>ID-502</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>MADE</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-527' target='_blank'>ID-527</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -726,6 +826,24 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>BrainSwipes</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-507' target='_blank'>ID-507</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>XCP-D</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-511' target='_blank'>ID-511</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Raw BIDS</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-512' target='_blank'>ID-512</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>fmap QC</td>
 <td>Frames containing line artifacts are removed from functional raw BIDS fmap files (in cases where the fmap file passes QC and is therefore used for data processing). Removed frames are documented in the relevant field map sidecar JSONs for which frame removal occurred. Three additional raw data QC fields used to identify frames to remove are now documented in the scans TSV metadata files (see fields containing <code>line2_*</code>). Finally, impacted sessions have been reprocessed post-frame removal. <a href='https://ucsd-actri.monday.com/item/ID-59' target='_blank'>ID-59</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
@@ -850,9 +968,33 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>Vineland</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-503' target='_blank'>ID-503</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>MLDS</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-504' target='_blank'>ID-504</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Vineland</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-510' target='_blank'>ID-510</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>Deferred Imitation</td>
 <td>Addition of instrument: Deferred Imitation Task: Gong and Berry-Go-Round <a href='https://ucsd-actri.monday.com/item/ID-63' target='_blank'>ID-63</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>SPM-2</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-648' target='_blank'>ID-648</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -1008,9 +1150,33 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>Anthropometrics</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-526' target='_blank'>ID-526</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>Child Nutrition</td>
 <td>Addition of the Child Nutrition Questionnaire. <a href='https://ucsd-actri.monday.com/item/ID-62' target='_blank'>ID-62</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>ecPROMIS- Sleep</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-632' target='_blank'>ID-632</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>ecPROMIS-PAGS</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-643' target='_blank'>ID-643</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Anthropometrics</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-650' target='_blank'>ID-650</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
@@ -1096,6 +1262,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>APA 1/2</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-647' target='_blank'>ID-647</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>TLFB</td>
 <td>Remove emails present in <code>user_completion</code> field. <a href='https://ucsd-actri.monday.com/item/ID-684' target='_blank'>ID-684</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
@@ -1143,7 +1315,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>PROMIS</td>
-<td>Metadata indicates that PROMIS is scored on a 5-point Likert scale with scores ranging from 0-4, but an additional scale of 1-5 is used as well. Score field names will be updated properly distinguish the scales. <a href='https://ucsd-actri.monday.com/item/ID-735' target='_blank'>ID-735</a><i></i></td>
+<td>Update score field names to distinguish between PSS4 (0–4) and PES (1–5) scales. PSS4: <code>total_score</code> → <code>pss4_total_score</code>; PES raw score: <code>total_raw_score</code> → <code>pes_total_raw_score</code>; PES T-score: <code>scale_score</code> → <code>pes_scale_t_score</code>. <a href='https://ucsd-actri.monday.com/item/ID-735' target='_blank'>ID-735</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -1154,9 +1326,51 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
+<td>Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-159' target='_blank'>ID-159</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
 <td>eHITS</td>
 <td>Participants missing all item responses are incorrectly scored as <code>0</code>; set values to null prior to analysis. <a href='https://ucsd-actri.monday.com/item/ID-38' target='_blank'>ID-38</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-505' target='_blank'>ID-505</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Child Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-509' target='_blank'>ID-509</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.0</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-523' target='_blank'>ID-523</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-524' target='_blank'>ID-524</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Demo</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-525' target='_blank'>ID-525</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>C-PACEs</td>
+<td> <a href='https://ucsd-actri.monday.com/item/ID-530' target='_blank'>ID-530</a><i></i></td>
+<td style='text-align: center;'><span class=pill>21.1</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
