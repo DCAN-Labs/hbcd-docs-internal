@@ -1,5 +1,3 @@
-# This script combines the former update-issues.py and make-release-notes.py scripts to update the issues in both locations, Known Issues page and latest BR release notes
-
 import html
 import os
 import markdown
@@ -73,7 +71,6 @@ def build_table(domain, rows):
 """)
     
     for issue_id, table, summary_html, br, is_resolved, status, is_internal in rows:
-        # internal_note = ' (internal only)' if is_internal else ''
         internal_note = '  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i>' if is_internal else ''
         status_pill_style = "pill open" if status == "Open" else "pill pending" if status == "Pending" else "pill resolved" if status == "Resolved" else "pill"
         # Keep resolved rows in the page so readers can reveal them.
@@ -106,7 +103,6 @@ def build_table_releasenotes(domain, rows):
 """)
 
     for issue_id, table, summary_html, is_resolved, status, is_internal in rows:
-        # internal_note = ' (internal only)' if is_internal else ''
         status_pill_style = "pill open" if status == "Open" else "pill pending" if status == "Pending" else "pill resolved" if status == "Resolved" else "pill"
         # Keep resolved rows in the page so readers can reveal them.
         row_attrs = ' data-known-issue-row data-resolved="true" hidden' if is_resolved else ' data-known-issue-row data-resolved="false"'

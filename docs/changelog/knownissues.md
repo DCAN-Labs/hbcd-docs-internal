@@ -284,12 +284,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Metadata field values were corrected for several instruments, but are not yet corrected in the JSON files. IN PARTICULAR, PLEASE CHECK <code>type_data</code> CAREFULLY as an incorrect data type may impact analyses. Impacted instruments include: <strong>APA 1/2</strong>, <strong>Bayley-4</strong>, and <strong>EEG Form-2</strong>. See details in <a href="../release-notes/#data-warning">Release Notes</a>. <a href='https://ucsd-actri.monday.com/item/ID-83' target='_blank'>ID-83</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
 </tr>
-<tr data-known-issue-row data-resolved="true" hidden>
-<td><span class='pill resolved'>Resolved</span></td>
-<td>FamilyPregnacyID</td>
-<td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. <a href='https://ucsd-actri.monday.com/item/ID-84' target='_blank'>ID-84</a><i></i></td>
-<td style='text-align: center;'><span class=pill>30.4</span></td>
-</tr>
 </tbody></table>
 
 </div>
@@ -653,6 +647,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Static Participant Info</td>
 <td>The <code>screen_race_multi__*</code> variables are almost entirely coded as '0' and should not be used for analysis. Users interested in race and ethnicity information should instead use the corresponding derived ACS race and ethnicity variable. Values will be corrected in a future release. <a href='https://ucsd-actri.monday.com/item/ID-81' target='_blank'>ID-81</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.1</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>FamilyPregnacyID</td>
+<td><code>FamilyPregnacyID</code> added to Static table (<code>par_gd_stc_family_preg_id</code>) to denote the family pregnancy based on pregnancies tied to the biological mother. <a href='https://ucsd-actri.monday.com/item/ID-84' target='_blank'>ID-84</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 </tbody></table>
 
