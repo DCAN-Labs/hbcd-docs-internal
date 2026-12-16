@@ -718,6 +718,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Provide BME-X outputs for all available T1w/T2w images regardless of raw data QC (release currently only includes outputs for passing scans). <a href='https://ucsd-actri.monday.com/item/ID-738' target='_blank'>ID-738</a><i></i></td>
 <td style='text-align: center;'><span class=pill>R3.1</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Excluded data</td>
+<td>A subset of MRI data was excluded from release 3.0 due to source data errors, including: 84 sessions associated with visits that were never marked <code>LaunchPad Complete</code>; 7 sessions with MRI scan session forms marked complete with no data entered; and 3 functional runs from a single participant’s V06 visit that were mislabeled. <a href='https://ucsd-actri.monday.com/item/ID-771' target='_blank'>ID-771</a><i></i></td>
+<td style='text-align: center;'><span class=pill>R3.1</span></td>
+</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Scanner info</td>
