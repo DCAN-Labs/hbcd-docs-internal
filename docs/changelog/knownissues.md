@@ -660,7 +660,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### MRI
+### Imaging
 
 <table class="compact-table-no-vertical-lines">
 <thead>
