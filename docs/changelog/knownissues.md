@@ -376,7 +376,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>ERICA</td>
-<td>Restore data available in release 2.1, but now missing, for ERICA Codes (3-9M) (n=51) and ERICA Codes (3-9M)-Reliability (n=66). <a href='https://ucsd-actri.monday.com/item/ID-763' target='_blank'>ID-763</a><i></i></td>
+<td>A subset of participant data present in 2.1 are missing from release 3.0: ERICA Codes (3-9M) n=51; ERICA Codes (3-9M)-Reliability n=66. <a href='https://ucsd-actri.monday.com/item/ID-763' target='_blank'>ID-763</a><i></i></td>
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -585,8 +585,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
-<td>ADI</td>
-<td>ADI in Static table (<code>par_gd_stc_adi_national_prcn</code>) is present, but completely unpopulated. <a href='https://ucsd-actri.monday.com/item/ID-675' target='_blank'>ID-675</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td>Static Participant Information</td>
+<td>Add ADI (<code>adi_national_prcn</code>) (currently missing source data). <a href='https://ucsd-actri.monday.com/item/ID-675' target='_blank'>ID-675</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -1168,7 +1168,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
 <td>TIC</td>
-<td>Add Transition in Care flags. <a href='https://ucsd-actri.monday.com/item/ID-694' target='_blank'>ID-694</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td>Add Transition in Care flags. <a href='https://ucsd-actri.monday.com/item/ID-694' target='_blank'>ID-694</a><i></i></td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
