@@ -251,7 +251,7 @@ df=df[df['Status on RTDs'] != 'Stuck/Excluded']
 df.to_csv("data/latest-gsheet-derived.tsv", sep='\t', index=False)
 
 # Flag internal-only issues before 'Type' is overwritten below
-df['Is Internal'] = df['Public or Internal RTDs'].astype(str).str.contains('internal')
+df['Is Internal'] = df['Public or Internal RTDs'].astype(str).str.contains('internal', case=False, na=False)
 
 # for rows where df['Status on RTDs'] == 'Resolved', set the 'type' to 'resolved' - REMOVE THIS LINE?
 df.loc[df['Status on RTDs'] == 'Resolved', 'Type'] = 'resolved'
