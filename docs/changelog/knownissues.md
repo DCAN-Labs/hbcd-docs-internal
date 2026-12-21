@@ -494,7 +494,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>Blood PEth</td>
-<td>Convert values of 999 to null. Users must do this manually until resolved prior to analysis. <a href='https://ucsd-actri.monday.com/item/ID-693' target='_blank'>ID-693</a><i></i></td>
+<td>Values of 999 converted to null. <a href='https://ucsd-actri.monday.com/item/ID-693' target='_blank'>ID-693</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -505,8 +505,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td>All</td>
-<td>Convert all cases where ethanol is QNS to -999 ETOH. <a href='https://ucsd-actri.monday.com/item/ID-719' target='_blank'>ID-719</a><i></i></td>
+<td>Nails</td>
+<td>When <code>c_ethanol_n</code> is 3 (Quantity Not Sufficient [QNS]), the corresponding <code>c_etoh_n</code> value is recoded to -999 to indicate that testing was not performed and no result is available. <a href='https://ucsd-actri.monday.com/item/ID-719' target='_blank'>ID-719</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
@@ -939,12 +939,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-102' target='_blank'>ID-102</a><i></i></td>
-<td style='text-align: center;'><span class=pill>30.3</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="true" hidden>
-<td><span class='pill resolved'>Resolved</span></td>
 <td>Axivity</td>
 <td>Addition of concatenated Axivity table. <a href='https://ucsd-actri.monday.com/item/ID-58' target='_blank'>ID-58</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
@@ -960,6 +954,30 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>GABI</td>
 <td>Exclusion of <code>setup_004_status</code> from <code>nt_pa_gabi</code> instrument (GABI setup) <a href='https://ucsd-actri.monday.com/item/ID-691' target='_blank'>ID-691</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>GABI</td>
+<td>Remove <code>nt_pa_gabi_setup_004_status</code>. <a href='https://ucsd-actri.monday.com/item/ID-786' target='_blank'>ID-786</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.2</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>GABI</td>
+<td><code>Source</code> changed from <code>Parent (Biological Father or Mother)</code> to <code>Child</code>. <a href='https://ucsd-actri.monday.com/item/ID-787' target='_blank'>ID-787</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>GABI</td>
+<td>Update description for <code>nt_pa_gabi_setup_003</code> to indicate that this is the date that data collection started. <a href='https://ucsd-actri.monday.com/item/ID-788' target='_blank'>ID-788</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="true" hidden>
+<td><span class='pill resolved'>Resolved</span></td>
+<td>Biosensors</td>
+<td>Update description for <code>nt_ch_sens_setup_std_001__01'</code> to indicate that this is the date that data collection started. <a href='https://ucsd-actri.monday.com/item/ID-789' target='_blank'>ID-789</a><i></i></td>
+<td style='text-align: center;'><span class=pill>30.3</span></td>
 </tr>
 </tbody></table>
 
@@ -1269,12 +1287,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td><span class='pill'>TBD</span></td>
 <td></td>
 <td> <a href='https://ucsd-actri.monday.com/item/ID-780' target='_blank'>ID-780</a><i></i></td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TBD</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-785' target='_blank'>ID-785</a><i></i></td>
 <td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 </tbody></table>

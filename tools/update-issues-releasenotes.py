@@ -10,11 +10,11 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 # https://docs.google.com/spreadsheets/d/1P6QFJaZjb-F5roWkzQXkoGFW1E95t9rge6RfNmmKozc/edit?gid=0#gid=0
 
-BR_latest = "30.4"
+BR_list = ["30.0", "30.1", "30.2", "30.3", "30.4"]  # Update this when a new release is made
 sheet_id = "1P6QFJaZjb-F5roWkzQXkoGFW1E95t9rge6RfNmmKozc"
 sheet_gid = "0"
 ISSUES_MD = "../docs/changelog/knownissues.md"
-RELEASENOTES_MD = f"../docs/changelog/versions/BR3X/BR{BR_latest}.md"
+RELEASENOTES_MD_TEMPLATE = "../docs/changelog/versions/BR3X/BR{br}.md"
 
 
 # FUNCTIONS
@@ -251,7 +251,7 @@ df=df[df['Status on RTDs'] != 'Stuck/Excluded']
 df.to_csv("data/latest-gsheet-derived.tsv", sep='\t', index=False)
 
 # Flag internal-only issues before 'Type' is overwritten below
-df['Is Internal'] = df['Type'].astype(str).str.contains('Internal RTDs only', case=False, na=False)
+df['Is Internal'] = df['Public or Internal RTDs'].astype(str).str.contains('internal')
 
 # for rows where df['Status on RTDs'] == 'Resolved', set the 'type' to 'resolved' - REMOVE THIS LINE?
 df.loc[df['Status on RTDs'] == 'Resolved', 'Type'] = 'resolved'
@@ -259,12 +259,10 @@ df.loc[df['Status on RTDs'] == 'Resolved', 'Type'] = 'resolved'
 # Prefix PR values
 df.loc[df['PR'] != '', 'PR'] = 'R' + df.loc[df['PR'] != '', 'PR']
 
-# Clear BR values at or below the latest release.
-br_numeric = pd.to_numeric(df['BR'], errors='coerce')
-df.loc[br_numeric <= float(BR_latest), 'BR'] = ''
-
 # Build Target column: Final BR first, then fill blanks with BR, then PR, then TBD if still blank
 df['Final BR'] = df['Final BR'].replace('', np.nan)
+# Normalize Final BR so "30" matches "30.0"
+df['Final BR'] = df['Final BR'].apply(lambda x: x + '.0' if isinstance(x, str) and x.isdigit() else x)
 df['BR'] = df['BR'].replace('', np.nan)
 df['PR'] = df['PR'].replace('', np.nan)
 df['BR'] = df['Final BR'].fillna(df['BR']).fillna(df['PR']).fillna('TBD')
@@ -278,9 +276,9 @@ grouped_by_domain = group_issues_by_domain(df)
 combined_tables_html_int = build_combined_tables(grouped_by_domain)
 insert_into_markdown(ISSUES_MD, combined_tables_html_int)
 
-# Draft release notes - only include issues with the latest Final BR
-df_release = df[(df['Final BR'] == BR_latest)]
-
-grouped_by_domain_release = group_issues_by_domain(df_release, release=True)
-combined_tables_html_int_RELEASE = build_combined_tables_releasenotes(grouped_by_domain_release)
-insert_into_markdown(RELEASENOTES_MD, combined_tables_html_int_RELEASE)
+# Draft release notes - one page per release in BR_list, using issues with that Final BR
+for br in BR_list:
+    df_release = df[df['Final BR'] == br]
+    grouped_by_domain_release = group_issues_by_domain(df_release, release=True)
+    combined_tables_html_int_RELEASE = build_combined_tables_releasenotes(grouped_by_domain_release)
+    insert_into_markdown(RELEASENOTES_MD_TEMPLATE.format(br=br), combined_tables_html_int_RELEASE)
