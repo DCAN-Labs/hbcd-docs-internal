@@ -617,7 +617,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>Static Participant Info</td>
-<td>Correct AOU race categorization for AI/AN (currently NH-Asian). Field to be removed for Release 3.0 if not addressed. <a href='https://ucsd-actri.monday.com/item/ID-760' target='_blank'>ID-760</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td>Remove AOU race AI/AN (categorization inaccurate - NH-Asian). <a href='https://ucsd-actri.monday.com/item/ID-760' target='_blank'>ID-760</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -1037,6 +1037,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Anthropometrics</td>
 <td>Adjusted age contains N=303 "unknown missing" values that are also missing 'Date of Administration'. <a href='https://ucsd-actri.monday.com/item/ID-33' target='_blank'>ID-33</a><i></i></td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>Breastfeeding Hx</td>
+<td>HDCC review negative adjusted age values (n=5) and potential errors/missing values for <code>ph_cg_phx__bfh_001_never_calc</code>. <a href='https://ucsd-actri.monday.com/item/ID-777' target='_blank'>ID-777</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
