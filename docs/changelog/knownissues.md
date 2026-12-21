@@ -162,6 +162,13 @@ This page tracks issues and updates associated with the next public data release
       <option value="pending">Pending</option>
       <option value="resolved">Resolved</option>
     </select>
+    <!-- Visibility filter (disabled for now; also re-enable the commented lines in the script below)
+    <select id="ki-visibility" aria-label="Filter by documentation visibility">
+      <option value="">Visibility</option>
+      <option value="internal">Internal only</option>
+      <option value="public">Internal &amp; public</option>
+    </select>
+    -->
     <select id="ki-domain">
       <option value="">Domain</option>
     </select>
@@ -727,6 +734,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 </tr>
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill open'>Open</span></td>
+<td>MRI Data Summary Form</td>
+<td>Fix incorrect and missing descriptions in Data Dictionary (e.g., descriptions for <code>005_1-40</code> and <code>011_1-2</code> should be <code>Sequence# Time Interrupted?</code> and <code>Image Acquired Checkbox</code>, respectively). <a href='https://ucsd-actri.monday.com/item/ID-780' target='_blank'>ID-780</a><i></i></td>
+<td style='text-align: center;'><span class=pill>TBD</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
 <td>Scan Summary</td>
 <td>Ensure that all variable descriptions in DD provide contextual information. <a href='https://ucsd-actri.monday.com/item/ID-781' target='_blank'>ID-781</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>TBD</span></td>
@@ -1247,52 +1260,6 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 </div>
 
-<div data-known-issue-domain markdown="1" hidden>
-
-<h3>UNSURE</h3>
-
-<table class="compact-table-no-vertical-lines">
-<thead>
-<tr style="font-size: 1.1em;">
-<th>Status</th><th>Table/Topic</th><th>Summary</th>
-<th>BR</th></tr>
-</thead>
-<tbody>
-
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TBD</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-772' target='_blank'>ID-772</a><i></i></td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TBD</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-775' target='_blank'>ID-775</a><i></i></td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TBD</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-777' target='_blank'>ID-777</a><i></i></td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TBD</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-778' target='_blank'>ID-778</a><i></i></td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
-<tr data-known-issue-row data-resolved="false">
-<td><span class='pill'>TBD</span></td>
-<td></td>
-<td> <a href='https://ucsd-actri.monday.com/item/ID-780' target='_blank'>ID-780</a><i></i></td>
-<td style='text-align: center;'><span class=pill>TBD</span></td>
-</tr>
-</tbody></table>
-
-</div>
-
 </div><!-- END KNOWN_ISSUES_TABLE -->
 
 
@@ -1303,6 +1270,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
     const domain = document.getElementById("ki-domain");
     const target = document.getElementById("ki-target");
     const statusFilter = document.getElementById("ki-status-filter");
+    // const visibility = document.getElementById("ki-visibility");
     const reset = document.getElementById("ki-reset");
     const countMessage = document.getElementById("ki-status");
     const empty = document.getElementById("ki-empty");
@@ -1313,6 +1281,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
       !domain ||
       !target ||
       !statusFilter ||
+      // !visibility ||
       !reset ||
       !container
     ) return;
@@ -1422,6 +1391,8 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
         domain: section ? getDomainName(section) : "",
         target: getText(row.cells[3]),
         status: normalize(getText(row.cells[0])),
+        // Eye-slash icon = excluded from public documentation.
+        // visibility: row.querySelector(".internal-tip") ? "internal" : "public",
         searchText: normalize(
           getText(row.cells[1]) + " " + getText(row.cells[2])
         )
@@ -1570,6 +1541,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
       const selectedDomain = domain.value;
       const selectedTarget = target.value;
       const selectedStatus = normalize(statusFilter.value);
+      // const selectedVisibility = visibility.value;
 
       let visibleCount = 0;
 
@@ -1586,8 +1558,12 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
         const matchesStatus =
           !selectedStatus || record.status === selectedStatus;
 
+        // const matchesVisibility =
+        //   !selectedVisibility || record.visibility === selectedVisibility;
+
         const visible =
           matchesSearch &&
+          // matchesVisibility &&
           matchesDomain &&
           matchesTarget &&
           matchesStatus;
@@ -1626,6 +1602,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
       domain.value = "";
       target.value = "";
       statusFilter.value = "";
+      // visibility.value = "";
 
       applyFilters();
     });

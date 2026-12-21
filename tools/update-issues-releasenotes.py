@@ -16,7 +16,6 @@ sheet_gid = "0"
 ISSUES_MD = "../docs/changelog/knownissues.md"
 RELEASENOTES_MD_TEMPLATE = "../docs/changelog/versions/BR3X/BR{br}.md"
 
-
 # FUNCTIONS
 def target_sort_key(br):
     """Sort Target (BR) values numerically ascending, with TBD sorted last."""
@@ -245,7 +244,7 @@ df = load_and_filter(sheet_id, sheet_gid)
 
 # Filter out rows where "Status on RTDs" equals Excluded and Domain equals "Unsure"
 df=df[df['Status on RTDs'] != 'Stuck/Excluded']
-# df=df[df['Domain'] != 'Unsure']
+df=df[df['Domain'] != 'UNSURE']
 
 # Save local copy for versioning
 df.to_csv("data/latest-gsheet-derived.tsv", sep='\t', index=False)
