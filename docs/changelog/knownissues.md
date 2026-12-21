@@ -4,6 +4,7 @@
     max-width: 90% !important;
     flex-grow: 1 !important;
 }
+.wy-menu-vertical li.current > ul { display: none; }
 .compact-table-no-vertical-lines td:first-child,
 .compact-table-no-vertical-lines th:first-child,
 .compact-table-no-vertical-lines td:nth-child(2),
@@ -192,7 +193,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Administrative
+<h3>Administrative</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -220,7 +221,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### All Data
+<h3>All Data</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -284,7 +285,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Behavior &amp; Child-Caregiver Interaction
+<h3>Behavior &amp; Child-Caregiver Interaction</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -462,7 +463,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Biospecimens &amp; Omics
+<h3>Biospecimens &amp; Omics</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -526,7 +527,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### EEG
+<h3>EEG</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -560,7 +561,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### HBCD General
+<h3>HBCD General</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -660,7 +661,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Imaging
+<h3>Imaging</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -790,7 +791,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Neurocognition &amp; Language
+<h3>Neurocognition &amp; Language</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -902,7 +903,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Novel Tech &amp; Wearable Sensors
+<h3>Novel Tech &amp; Wearable Sensors</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -954,7 +955,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Physical Health
+<h3>Physical Health</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -1042,7 +1043,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Pregnancy &amp; Environmental Exposure
+<h3>Pregnancy &amp; Environmental Exposure</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -1112,7 +1113,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 
 <div data-known-issue-domain markdown="1" hidden>
 
-### Social &amp; Environmental Determinants
+<h3>Social &amp; Environmental Determinants</h3>
 
 <table class="compact-table-no-vertical-lines">
 <thead>

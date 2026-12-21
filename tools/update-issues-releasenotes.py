@@ -59,7 +59,7 @@ def insert_into_markdown(md_path, combined_html):
 def build_table(domain, rows):
     table_parts = []
 
-    table_parts.append(f"### {html.escape(str(domain))}")
+    table_parts.append(f"<h3>{html.escape(str(domain))}</h3>")
     table_parts.append("""
 <table class="compact-table-no-vertical-lines">
 <thead>
@@ -92,7 +92,7 @@ def build_table(domain, rows):
 def build_table_releasenotes(domain, rows):
     table_parts = []
 
-    table_parts.append(f"### {html.escape(str(domain))}")
+    table_parts.append(f"<h3>{html.escape(str(domain))}</h3>")
     table_parts.append("""
 <table class="compact-table-no-vertical-lines">
 <thead>
