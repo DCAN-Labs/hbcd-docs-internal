@@ -1138,6 +1138,36 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <td>Review calculation of LMP and pregnancy recognition: using gestational weeks results in values that are too early. <a href='https://ucsd-actri.monday.com/item/ID-753' target='_blank'>ID-753</a><i></i></td>
 <td style='text-align: center;'><span class=pill>31.X</span></td>
 </tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>TLFB</td>
+<td>A subset of participants with V2 responses are missing corresponding V1 responses and vice versa. Under review by HDCC. <a href='https://ucsd-actri.monday.com/item/ID-791' target='_blank'>ID-791</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>TLFB</td>
+<td>Resolve missing V1 weekly data. <a href='https://ucsd-actri.monday.com/item/ID-793' target='_blank'>ID-793</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>TLFB</td>
+<td>Update weekly totals that are missing for a subset of substances. <a href='https://ucsd-actri.monday.com/item/ID-794' target='_blank'>ID-794</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>TLFB</td>
+<td>Correct alcohol flags for 4 PNR cases noted by SMEs. <a href='https://ucsd-actri.monday.com/item/ID-795' target='_blank'>ID-795</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
+<tr data-known-issue-row data-resolved="false">
+<td><span class='pill open'>Open</span></td>
+<td>TLFB</td>
+<td>Confirm with sites that visit start date, age, and gestational age values flagged by SMEs are accurate. <a href='https://ucsd-actri.monday.com/item/ID-796' target='_blank'>ID-796</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td style='text-align: center;'><span class=pill>31.X</span></td>
+</tr>
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>EPDS</td>
