@@ -365,7 +365,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="false">
 <td><span class='pill pending'>Pending</span></td>
 <td>ERICA</td>
-<td>Update the ERICA Final-Derived (mh_cg_erica_3_9m_final), age and date values to derive from ERICA Administration form instead of ERICA Codes (3–9M) form. <a href='https://ucsd-actri.monday.com/item/ID-745' target='_blank'>ID-745</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
+<td>For the 'ERICA-Final Derived' table (mh_cg_erica_3_9m_final), age and date will be updated to derive from the ERICA Administration instead of ERICA Codes (3–9M) form. <a href='https://ucsd-actri.monday.com/item/ID-745' target='_blank'>ID-745</a><i>  <i class="fa-solid fa-eye-slash icon-rotate internal-tip" data-tooltip="Excluded from public documentation."></i></i></td>
 <td style='text-align: center;'><span class=pill>30.4</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="false">
@@ -419,7 +419,7 @@ container.querySelector(&#x27;[data-known-issues-empty]&#x27;).hidden =
 <tr data-known-issue-row data-resolved="true" hidden>
 <td><span class='pill resolved'>Resolved</span></td>
 <td>ERICA</td>
-<td>Add all age and <code>date_taken</code> fields (currently excluded due to use of coding rather than visit dates). <a href='https://ucsd-actri.monday.com/item/ID-45' target='_blank'>ID-45</a><i></i></td>
+<td>Added all age and <code>date_taken</code> fields excluded from 2.1 due to use of coding rather than visit dates (fields added, but values not yet corrected - see issue ID 745). <a href='https://ucsd-actri.monday.com/item/ID-45' target='_blank'>ID-45</a><i></i></td>
 <td style='text-align: center;'><span class=pill>30.2</span></td>
 </tr>
 <tr data-known-issue-row data-resolved="true" hidden>
