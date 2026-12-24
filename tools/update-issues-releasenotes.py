@@ -243,7 +243,8 @@ def group_issues_by_domain(df, release=False):
 df = load_and_filter(sheet_id, sheet_gid)
 
 # Filter out rows where "Status on RTDs" equals Excluded and Domain equals "Unsure"
-df=df[df['Status on RTDs'] != 'Stuck/Excluded']
+df=df[df['Status on RTDs'] != 'Stuck']
+df=df[df['Status on RTDs'] != 'Exclude']
 df=df[df['Domain'] != 'UNSURE']
 
 # Save local copy for versioning
